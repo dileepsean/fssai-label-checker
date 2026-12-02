@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+  <rect width="920" height="420" fill="#f4f0e6"/>
+  <text x="36" y="42" font-family="Georgia, serif" font-size="22" fill="#0e3b2e">How a label is screened</text>
+  <g font-family="sans-serif" font-size="14" fill="#1f1a14">
+    <rect x="36" y="70" width="180" height="64" rx="10" fill="#0e3b2e"/>
+    <text x="126" y="98" text-anchor="middle" fill="#f4f0e6">Photo or pasted text</text>
+    <text x="126" y="118" text-anchor="middle" fill="#d5e6dc" font-size="12">English, Hindi, Telugu</text>
+
+    <rect x="280" y="70" width="180" height="64" rx="10" fill="#ffffff" stroke="#0e3b2e"/>
+    <text x="370" y="98" text-anchor="middle">Tesseract OCR</text>
+    <text x="370" y="118" text-anchor="middle" fill="#5c564c" font-size="12">skipped when text is pasted</text>
+
+    <rect x="524" y="70" width="180" height="64" rx="10" fill="#ffffff" stroke="#0e3b2e"/>
+    <text x="614" y="98" text-anchor="middle">Field reader</text>
+    <text x="614" y="118" text-anchor="middle" fill="#5c564c" font-size="12">no model required</text>
+
+    <rect x="524" y="168" width="180" height="56" rx="10" fill="#fff" stroke="#c65d12" stroke-dasharray="4 3"/>
+    <text x="614" y="192" text-anchor="middle">Optional language model</text>
+    <text x="614" y="208" text-anchor="middle" fill="#5c564c" font-size="12">fills gaps only</text>
+
+    <rect x="280" y="260" width="180" height="72" rx="10" fill="#ffffff" stroke="#0e3b2e"/>
+    <text x="370" y="288" text-anchor="middle">Rules engine</text>
+    <text x="370" y="308" text-anchor="middle" fill="#5c564c" font-size="12">data/rules.yaml</text>
+
+    <rect x="524" y="260" width="360" height="72" rx="10" fill="#0e3b2e"/>
+    <text x="704" y="288" text-anchor="middle" fill="#f4f0e6">Pass · Missing · Needs review · Verify</text>
+    <text x="704" y="310" text-anchor="middle" fill="#d5e6dc" font-size="12">HTML, Markdown, PDF, JSON</text>
+
+    <path d="M216 102 H280" stroke="#0e3b2e" stroke-width="2" fill="none"/>
+    <path d="M460 102 H524" stroke="#0e3b2e" stroke-width="2" fill="none"/>
+    <path d="M614 134 V168" stroke="#c65d12" stroke-width="2" fill="none"/>
+    <path d="M614 224 V292 H460" stroke="#0e3b2e" stroke-width="2" fill="none"/>
+    <path d="M460 296 H524" stroke="#0e3b2e" stroke-width="2" fill="none"/>
+  </g>
+  <text x="36" y="390" font-family="sans-serif" font-size="13" fill="#5c564c">Citations live in the rule file. A clause that was not read is marked verify and is not scored as missing.</text>
+</svg>

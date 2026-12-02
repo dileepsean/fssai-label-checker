@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE — NOT A REAL PRODUCT
+AnnAI Demo Foods
+
+Name of food: Chicken and egg soup
+
+Ingredients: water, chicken meat, egg, wheat flour, salt, spice, vegetable oil (palmolein).
+
+Allergen: Contains egg, wheat.
+
+Nutritional information per 100 g
+Energy 60 kcal
+Protein 4 g
+Carbohydrate 5 g
+Total sugars 1 g
+Added sugars 0.5 g
+Total fat 2 g
+Saturated fat 0.6 g
+Trans fat 0.1 g
+Sodium 320 mg
+Serving size: 150 g
+Number of servings: 2
+Per serve % RDA: Energy 4%
+
+Manufactured by: AnnAI Demo Foods, Plot 3, Soup Lane, Delhi 110001, India
+
+Net Qty: 300 g
+MRP Rs. 75.00 inclusive of all taxes
+Batch No.: CS18
+Date of manufacture: 20/11/2026
+Use by: 20/05/2027
+
+Customer care: AnnAI Demo Foods, Plot 3, Soup Lane, Delhi 110001. Tel 1800-202-4545 Email care@annaidemo.example
+FSSAI Lic. No. 13322002000444

@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE — NOT A REAL PRODUCT
+AnnAI Demo Foods
+
+Name of food: Plain oats
+
+VEGETARIAN — green filled circle inside a green square
+
+Ingredients: Rolled oats.
+
+Nutritional information per 100 g
+Energy 370 kcal
+Protein 13 g
+Carbohydrate 60 g
+Total sugars 1 g
+Added sugars 0 g
+Total fat 7 g
+Saturated fat 1 g
+Trans fat 0 g
+Sodium 5 mg
+Serving size: 40 g
+Number of servings: 8
+Per serve % RDA: Energy 7%
+
+Manufactured by: AnnAI Demo Foods, Plot 12, Food Park, Hyderabad 500076, India
+
+Net Qty: 400 g
+MRP Rs. 80.00 inclusive of all taxes
+Batch No.: PO01
+Date of manufacture: 01/06/2026
+Use by: 01/12/2026
+
+Customer care: AnnAI Demo Foods, Plot 12, Hyderabad 500076. Tel 1800-202-4545 Email care@annaidemo.example
+FSSAI Lic. No. 1002201500042

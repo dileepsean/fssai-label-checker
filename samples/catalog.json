@@ -1,0 +1,72 @@
+[
+  {
+    "id": "compliant_masala_oats",
+    "title": "Masala oats — complete label",
+    "blurb": "Synthetic English label with the core declarations filled in.",
+    "text": "texts/compliant_masala_oats.txt",
+    "image": "images/compliant_masala_oats.png"
+  },
+  {
+    "id": "incomplete_namkeen",
+    "title": "Namkeen — several declarations missing",
+    "blurb": "No veg mark, no allergen line, no licence, no use-by, no added sugar or sodium, no care e-mail.",
+    "text": "texts/incomplete_namkeen.txt",
+    "image": "images/incomplete_namkeen.png"
+  },
+  {
+    "id": "hindi_biscuits",
+    "title": "Masala biscuit — Hindi and English",
+    "blurb": "Devanagari headings with the English nutrient and allergen words the regulations also accept.",
+    "text": "texts/hindi_biscuits.txt",
+    "image": "images/hindi_biscuits.png"
+  },
+  {
+    "id": "telugu_avakaya",
+    "title": "Avakaya pickle — Telugu and English",
+    "blurb": "Telugu headings on a vegetarian pickle label. Mustard is not in the regulation 5(14) allergen list.",
+    "text": "texts/telugu_avakaya.txt",
+    "image": "images/telugu_avakaya.png"
+  },
+  {
+    "id": "imported_cocoa_bar",
+    "title": "Imported cocoa bar — country of origin missing",
+    "blurb": "An Indian importer is named. The country where the chocolate was made is not.",
+    "text": "texts/imported_cocoa_bar.txt",
+    "image": "images/imported_cocoa_bar.png"
+  },
+  {
+    "id": "nonveg_chicken_soup",
+    "title": "Chicken soup — veg mark missing",
+    "blurb": "Chicken and egg are in the ingredients. The brown-triangle declaration is not.",
+    "text": "texts/nonveg_chicken_soup.txt",
+    "image": "images/nonveg_chicken_soup.png"
+  },
+  {
+    "id": "bad_licence",
+    "title": "Oats — licence number the wrong length",
+    "blurb": "Everything else is filled in. The licence number has 13 digits.",
+    "text": "texts/bad_licence.txt",
+    "image": null
+  },
+  {
+    "id": "iodised_salt",
+    "title": "Iodised salt — nutrition labelling exempt",
+    "blurb": "Salt and salt substitutes do not need the nutrition panel. The veg mark is still required.",
+    "text": "texts/iodised_salt.txt",
+    "image": null
+  },
+  {
+    "id": "aspartame_cola",
+    "title": "Diet cola — aspartame warning missing",
+    "blurb": "Caffeine is declared. The phenylketonurics warning for aspartame is not.",
+    "text": "texts/aspartame_cola.txt",
+    "image": null
+  },
+  {
+    "id": "best_before_only",
+    "title": "Besan — best before used instead of use by",
+    "blurb": "Best before is optional extra information. It does not replace expiry or use by.",
+    "text": "texts/best_before_only.txt",
+    "image": null
+  }
+]

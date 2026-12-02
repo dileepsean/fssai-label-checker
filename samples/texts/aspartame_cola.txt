@@ -1,0 +1,35 @@
+SYNTHETIC SAMPLE — NOT A REAL PRODUCT
+AnnAI Demo Beverages
+
+Name of food: Diet cola
+
+VEGETARIAN — green filled circle inside a green square
+
+Ingredients: carbonated water, caramel colour (INS 150d), phosphoric acid (INS 338), sweetener (aspartame), caffeine, acidity regulator (INS 331).
+
+Contains caffeine.
+
+Nutritional information per 100 ml
+Energy 1 kcal
+Protein 0 g
+Carbohydrate 0 g
+Total sugars 0 g
+Added sugars 0 g
+Total fat 0 g
+Saturated fat 0 g
+Trans fat 0 g
+Sodium 12 mg
+Serving size: 250 ml
+Number of servings: 1
+Per serve % RDA: Energy 0%
+
+Manufactured by: AnnAI Demo Beverages, Plot 6, Cola Road, Bengaluru, Karnataka 560001, India
+
+Net Qty: 250 ml
+MRP Rs. 35.00 inclusive of all taxes
+Batch No.: DC25
+Date of manufacture: 05/11/2026
+Use by: 05/05/2027
+
+Customer care: AnnAI Demo Beverages, Plot 6, Bengaluru 560001. Tel 1800-202-4545 Email care@annaidemo.example
+FSSAI Lic. No. 11225003000555

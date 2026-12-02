@@ -1,0 +1,19 @@
+SYNTHETIC SAMPLE — NOT A REAL PRODUCT
+AnnAI Demo Foods
+
+Name of food: Iodised salt
+
+VEGETARIAN — green filled circle inside a green square
+
+Ingredients: Iodised salt.
+
+Manufactured by: AnnAI Demo Foods, Plot 8, Salt Road, Ahmedabad, Gujarat 380015, India
+
+Net Qty: 1 kg
+MRP Rs. 28.00 inclusive of all taxes
+Batch No.: SL04
+Date of manufacture: 01/01/2026
+Use by: 01/01/2028
+
+Customer care: AnnAI Demo Foods, Plot 8, Ahmedabad 380015. Tel 1800-202-4545 Email care@annaidemo.example
+FSSAI Lic. No. 10718004000666

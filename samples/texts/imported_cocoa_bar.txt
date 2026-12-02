@@ -1,0 +1,36 @@
+SYNTHETIC SAMPLE — NOT A REAL PRODUCT
+AnnAI Demo Imports
+
+Name of food: Dark cocoa bar
+
+VEGETARIAN — green filled circle inside a green square
+
+Ingredients: sugar, cocoa mass, cocoa butter, milk solids, emulsifier (soy lecithin INS 322).
+
+Allergen: Contains milk, soy.
+
+Nutritional information per 100 g
+Energy 540 kcal
+Protein 7 g
+Carbohydrate 50 g
+Total sugars 42 g
+Added sugars 40 g
+Total fat 34 g
+Saturated fat 20 g
+Trans fat 0.1 g
+Sodium 40 mg
+Serving size: 20 g
+Number of servings: 5
+Per serve % RDA: Energy 5%
+
+Imported by: AnnAI Demo Imports, 22 Harbour Road, Chennai, Tamil Nadu 600001, India
+Manufactured by: Demo Chocolates, 8 Cocoa Street, Antwerp
+
+Net Qty: 100 g
+MRP Rs. 180.00 inclusive of all taxes
+Batch No.: DC77
+Date of manufacture: 01/08/2026
+Use by: 01/08/2027
+
+Customer care: AnnAI Demo Imports, 22 Harbour Road, Chennai 600001. Tel 1800-202-4545 Email care@annaidemo.example
+FSSAI Lic. No. 12423008000111

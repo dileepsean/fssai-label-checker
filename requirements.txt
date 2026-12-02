@@ -1,0 +1,5 @@
+streamlit>=1.40
+Pillow>=10
+pytesseract>=0.3.13
+PyYAML>=6
+fpdf2>=2.8.2
