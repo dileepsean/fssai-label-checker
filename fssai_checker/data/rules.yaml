@@ -1,0 +1,601 @@
+# Screening rules for packaged-food labels.
+# Citations are limited to text read from the sources in `meta.sources`.
+# citation_status: established — the clause was read and this check follows it.
+# citation_status: verify — no clause is being treated as a failure, or the
+# duty depends on a fact the label text cannot settle.
+# Do not add a clause number that is not listed on the rule that uses it.
+
+meta:
+  version: "2026.12.02"
+  title: "FSSAI label screening rules"
+  instrument: "Food Safety and Standards (Labelling and Display) Regulations, 2020"
+  principal_notification: "F. No. 1-94/FSSAI/SP(Labelling)/2014(Pt-2), dated 17 November 2020"
+  compendium: "FSSAI compendium, Labelling and Display, Version VIII (09.09.2025)"
+  compendium_url: "https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf"
+  amendments_page: "https://www.fssai.gov.in/food-law/regulations/amendments/labelling-display"
+  sources:
+    - id: labelling_2020
+      name: "Food Safety and Standards (Labelling and Display) Regulations, 2020"
+      note: "Principal regulations, Gazette notification dated 17 November 2020, as consolidated in the FSSAI compendium Version VIII (09.09.2025)."
+    - id: lm_pcr_2011
+      name: "Legal Metrology (Packaged Commodities) Rules, 2011"
+      note: "Regulation 5(8) of the labelling regulations points here for net quantity, retail sale price and consumer-care details. Rule 6 text is taken from the Department of Consumer Affairs compilation with amendments as on 24 December 2024. Rule 6(2) is the text substituted by GSR 385(E) dated 14 May 2015 (e-mail no longer qualified by 'if available')."
+    - id: fssai_numbering_2011
+      name: "FSSAI letter on a uniform numbering system, dated 19 July 2011"
+      note: "Letter No. 23-Dir(Enf)/FSSAI/2011. 14 digits; first digit 1 for a licence and 2 for a registration; next two digits for the state, UT or central authority."
+    - id: foscos_faq
+      name: "FoSCoS licence and registration FAQ"
+      note: "FAQ answer: the licence number is 14 digits and starts with 1; the registration number is 14 digits and starts with 2. A format match is not proof the number is active."
+      url: "https://foscos.fssai.gov.in/faqs-license-registration?faqType=LR"
+  not_yet_in_force:
+    - name: "Food Safety and Standards (Labelling and Display) First Amendment Regulations, 2026"
+      notified: "2026-03-24"
+      in_force: "2027-07-01"
+      note: "Infant-nutrition RDA flexibility, a wider raw-agricultural nutrition exemption, and a rewritten non-retail container list. Not scored as failures before the in-force date."
+    - name: "Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026"
+      notified: "2026-11-06"
+      in_force: "2028-07-01"
+      note: "Inserts a milk and milk-product logo as Schedule I paragraph (3). Not scored as a failure before 1 July 2028."
+  fopl_note: "Front-of-pack nutrition warning labels are not a notified requirement of the 2020 regulations in the Version VIII compendium. On 26 November 2026 the Supreme Court of India directed FSSAI to finalise a draft red-hexagon scheme. Until a gazette amendment is notified, a missing front-of-pack nutrition symbol is recorded as verify and is not a failure."
+  disclaimer: "This file drives a screening aid. It is not legal advice and it is not an FSSAI determination. Print size, colour, contrast and panel geometry are not measured from text."
+
+rules:
+  - id: language_script
+    title: "English or Hindi"
+    category: "Identity"
+    citation: "Regulation 4(5)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The declarations required by these regulations are in English or in Hindi in Devanagari. Another language may be added and must not contradict the English or Hindi."
+
+  - id: name_of_food
+    title: "Name of the food"
+    category: "Identity"
+    citation: "Regulation 5(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The package carries the name of the food, indicating its true nature. A brand name may be added. Where a standard names the food, that name is used."
+
+  - id: name_front_of_pack
+    title: "Name on the front of pack"
+    category: "Identity"
+    citation: "Regulation 5(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The name of the food is on the front of the pack. A text extract does not show which panel a line was printed on unless the reader marks the text as the front."
+
+  - id: ingredients_list
+    title: "List of ingredients"
+    category: "Ingredients and allergens"
+    citation: "Regulation 5(2)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Except for a single-ingredient food, the label carries a list titled Ingredients or an equivalent heading."
+
+  - id: ingredients_order
+    title: "Descending order of ingredients"
+    category: "Ingredients and allergens"
+    citation: "Regulation 5(2)(b)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Ingredients are listed in descending order of weight or volume at the time of manufacture. A label does not show those weights, so the order is not scored."
+
+  - id: additives
+    title: "Food additives in the ingredient list"
+    category: "Ingredients and allergens"
+    citation: "Regulation 5(5)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "An additive's functional class is declared with its specific name or INS number. An artificial flavour is declared by its common name. A natural flavour may use the class name."
+
+  - id: allergens
+    title: "Allergen declaration"
+    category: "Ingredients and allergens"
+    citation: "Regulation 5(14)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Gluten cereals (by the cereal's name), crustacean, milk, egg, fish, nut, soy and sulphite at 10 mg/kg or more are declared as Contains. May contain is the cross-contact form and does not replace Contains for an ingredient that is used."
+
+  - id: nutrition_basis
+    title: "Nutrition panel basis"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Nutrition information is given per 100 g or 100 ml, or per single consumption pack. Some foods are exempt under regulation 5(3)(c). A pack up to 100 cm² may omit it under regulation 8(1), and a non-retail container may put it in the accompanying documents under regulation 10(2)(c)."
+
+  - id: nutrient_energy
+    title: "Energy"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(i)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Energy is declared in kcal when a nutrition panel is required."
+
+  - id: nutrient_protein
+    title: "Protein"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(A)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Protein is declared in grams when a nutrition panel is required."
+
+  - id: nutrient_carbohydrate
+    title: "Carbohydrate"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(B)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Carbohydrate is declared in grams when a nutrition panel is required."
+
+  - id: nutrient_total_sugars
+    title: "Total sugars"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(B)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Total sugars are declared when a nutrition panel is required. Added sugars are a separate line."
+
+  - id: nutrient_added_sugars
+    title: "Added sugars"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(B)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Added sugars are declared when a nutrition panel is required, including when the amount is zero."
+
+  - id: nutrient_total_fat
+    title: "Total fat"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(C)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Total fat is declared in grams when a nutrition panel is required."
+
+  - id: nutrient_saturated_fat
+    title: "Saturated fat"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(C)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Saturated fat is declared when a nutrition panel is required. The compendium proviso requires it only if total fat in the final food is more than 0.5 percent. It may be declared as not more than."
+
+  - id: nutrient_trans_fat
+    title: "Trans fat"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(C)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Trans fat, other than naturally occurring trans fat, is declared when a nutrition panel is required. The same 0.5 percent total-fat proviso applies. It may be declared as not more than."
+
+  - id: nutrient_sodium
+    title: "Sodium"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(D)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Sodium is declared in milligrams when a nutrition panel is required."
+
+  - id: nutrient_serving
+    title: "Serving size and number of servings"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(iv)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The panel states the serving measure, with the amount in grams or millilitres, and the number of servings in the package."
+
+  - id: nutrient_rda
+    title: "Per-serve contribution to RDA"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Per-serve percentage contribution to RDA is given. The regulation calculates it on 2000 kcal, 67 g total fat, 22 g saturated fat, 2 g trans fat, 50 g added sugar and 2000 mg sodium."
+
+  - id: nutrient_cholesterol
+    title: "Cholesterol"
+    category: "Nutrition"
+    citation: "Regulation 5(3)(b)(ii)(C)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Cholesterol is required only for products containing fats of animal origin where total fat is more than 0.5 percent. The label text usually cannot settle both conditions."
+
+  - id: veg_declaration
+    title: "Veg or non-veg declaration"
+    category: "Veg and non-veg mark"
+    citation: "Regulation 5(4)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Non-veg food carries a brown filled triangle in a brown square. Veg food carries a green filled circle in a green square. Milk, milk products, honey and beeswax are vegetarian. The mark is not required for mineral water, packaged drinking water, carbonated water, alcoholic beverages, liquid milk, milk powders and honey."
+
+  - id: veg_symbol_measure
+    title: "Symbol size, colour and position"
+    category: "Veg and non-veg mark"
+    citation: "Regulation 5(4)(c) and regulation 5(4)(d)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "The symbol has a minimum size from the table in regulation 5(4)(c) and sits on a contrasting ground, close to the name, on the front. Text cannot measure the mark."
+
+  - id: manufacturer_address
+    title: "Name and address of the brand owner"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(6)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The label declares the name and complete address of the brand owner, preceded by Manufactured by, Marketed by, Packed and Marketed by, or the matching phrase."
+
+  - id: fssai_logo
+    title: "FSSAI logo"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(7)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The FSSAI logo is displayed in a colour that contrasts with the background. A graphic logo often does not survive OCR, so a missing word is not the same as a missing logo."
+
+  - id: licence_number
+    title: "FSSAI licence or registration number"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(7)(a) and 5(7)(b)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The brand owner's 14-digit licence or registration number is printed with the logo. If the manufacturer, marketer, packer or bottler is a different business, that number is printed as well. Format follows the 19 July 2011 numbering letter and the FoSCoS FAQ. Format is not proof the number is active."
+
+  - id: net_quantity
+    title: "Net quantity"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(8), read with rule 6(1)(c) of the Legal Metrology (Packaged Commodities) Rules, 2011"
+    instrument: lm_pcr_2011
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Net quantity is declared in a standard unit of weight, measure or number, excluding the wrapper."
+
+  - id: mrp
+    title: "Retail sale price"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(8), read with rule 6(1)(e) of the Legal Metrology (Packaged Commodities) Rules, 2011"
+    instrument: lm_pcr_2011
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The package shows the maximum retail price in Indian currency and shows that the price is inclusive of all taxes."
+
+  - id: customer_care
+    title: "Consumer-care contact"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(8), read with rule 6(2) of the Legal Metrology (Packaged Commodities) Rules, 2011"
+    instrument: lm_pcr_2011
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The package bears the name, address, telephone number and e-mail address of the person or office to contact for a consumer complaint. The 'if available' qualifier on e-mail was removed by GSR 385(E) dated 14 May 2015."
+
+  - id: batch_lot
+    title: "Lot, code or batch"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(9)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "A batch, code or lot number is declared. On a pack of not more than 100 cm² it may be omitted from that pack and given on the multi-unit pack (regulation 8(1))."
+
+  - id: date_manufacture
+    title: "Date of manufacture or packing"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(10)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Date of manufacture or of packaging is declared. Legal Metrology rule 6(1)(d) also requires the month and year of manufacture, pre-packing or import. A pack under 30 cm² may omit the date from that pack and give it on the multi-unit pack (regulation 8(1)(a))."
+
+  - id: date_expiry
+    title: "Expiry or use by"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(10)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Expiry or use by is declared. Best before may be added. It does not replace expiry or use by. Some foods are exempt from an expiry indication under regulation 5(10)(d); this checker does not guess that exemption."
+
+  - id: dates_grouped
+    title: "Dates grouped in one place"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(10)(e)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Date of manufacture or packaging and expiry or use by are grouped together and given at one place."
+
+  - id: date_format_short_life
+    title: "Day, month and year on a short shelf life"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(10)(b)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Shelf life up to three months is declared as day, month and year. A longer life may use month and year, and may also use day, month and year. The checker flags a month-year manufacture date only when both dates parse and the gap is within three months."
+
+  - id: date_storage
+    title: "Storage condition the date depends on"
+    category: "Business, quantity and dates"
+    citation: "Regulation 5(10)(c)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "If the date is valid only under a stated storage condition, that condition is declared. The text does not show whether the date depends on storage."
+
+  - id: importer_address
+    title: "Importer name and address"
+    category: "Imports"
+    citation: "Regulation 5(6)(b)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Food imported into India also carries the name and complete address of the importer in India. A pack up to 100 cm² may omit the importer's name and address from that pack (regulation 8(1))."
+
+  - id: country_of_origin
+    title: "Country of origin"
+    category: "Imports"
+    citation: "Regulation 5(12)(a)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Food imported into India declares the country of origin. This is scored when the label says it is imported, or when you mark the pack as imported."
+
+  - id: import_regulations_note
+    title: "Import Regulations, 2017"
+    category: "Imports"
+    citation: "Regulation 5(11)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Imported products are also governed by the Food Safety and Standards (Import) Regulations, 2017. Those regulations are not evaluated here."
+
+  - id: decl_caffeine
+    title: "Added caffeine"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 1(1), serial 3, read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Food with added caffeine declares CONTAINS CAFFEINE, in a rectangular box. The checker treats the word caffeine in the ingredient list as added caffeine. Plain tea or coffee, with no caffeine ingredient, is not flagged."
+
+  - id: decl_aspartame
+    title: "Aspartame warning"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 1(4), serial 1, read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "A food containing aspartame declares that it contains aspartame and that it is not recommended for phenylketonurics, in a rectangular box."
+
+  - id: decl_other_sweeteners
+    title: "Other non-caloric sweeteners"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraphs 1(3) and 1(4), read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: true
+    requirement: "Acesulfame potassium, sucralose, saccharin, steviol glycoside and neotame have their own boxed warnings. The compendium table is too compressed to store each sentence here, so the checker asks for a human check instead of inventing the sentence."
+
+  - id: decl_msg
+    title: "Monosodium glutamate"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 1(4), serial 4, read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Added monosodium glutamate is declared, with the statement that it is not recommended for infants below 12 months and pregnant women."
+
+  - id: decl_plant_sterol
+    title: "Plant sterol or stanol"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 1(10), read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Added plant sterol is declared as Contains Plant Sterol, with the medical-supervision line and the warning not to exceed 3 g a day of sterols, stanols or both."
+
+  - id: decl_milk_powder_infant
+    title: "Milk powder — not for infants under six months"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 2.3"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Milk powder, skimmed milk powder and condensed milk that can be reconstituted declare that they are not to be used for infants below six months."
+
+  - id: decl_multisource_oil
+    title: "Multi-source edible oil"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 2.1(4)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "An admixture of edible oils carries MULTI-SOURCE EDIBLE OIL on the front, the name and percent of each oil, and NOT TO BE SOLD LOOSE. Font sizes are not measured."
+
+  - id: decl_oil_superlatives
+    title: "Refined-oil expressions that are not allowed"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 2.1(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Refined vegetable oils and fats are not described as Super-Refined, Extra-Refined, Micro-Refined, Double Refined or Ultra-Refined."
+
+  - id: decl_coffee_chicory
+    title: "Coffee-chicory mixture"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 2.2"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "A coffee and chicory mixture declares the percent of coffee and the percent of chicory on the front. The compendium records this amended wording as in force from 1 July 2026."
+
+  - id: decl_fortified
+    title: "Fortified food wording"
+    category: "Conditional declarations"
+    citation: "Schedule I, paragraph (1), read with regulation 5(7)(e)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Fortified food carries the words fortified with, and the name of the fortificant, plus the fortified logo. The logo itself is not read from text."
+
+  - id: decl_organic_logo
+    title: "Organic logo"
+    category: "Conditional declarations"
+    citation: "Schedule I, paragraph (2)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Certified organic food carries the logo specified for the Organic Foods Regulations, 2017. The logo is a graphic, so an organic claim is only flagged for a visual check."
+
+  - id: decl_gluten_free_plant
+    title: "Gluten-free plant statement"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 2.5"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "If a gluten-free food is made in a plant that also makes gluten-containing food, the label says so. The plant fact is not on the label, so this is not scored as missing."
+
+  - id: decl_pan_masala
+    title: "Pan masala and supari warnings"
+    category: "Conditional declarations"
+    citation: "Schedule II, paragraph 1(3), serials 1 and 2, read with regulation 7(1)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "Pan masala declares that chewing it is injurious to health. Supari carries the matching supari warning. The pan masala warning's 50 percent front-of-pack coverage is not measured."
+
+  - id: claim_conflict
+    title: "Claim that contradicts the panel"
+    category: "Conditional declarations"
+    citation: "Regulation 4(3)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "The label is not presented in a way that is false or misleading. This check fires only for a direct contradiction the panel itself shows, such as 'no added sugar' beside added sugars above zero."
+
+  - id: non_retail_statement
+    title: "Not for retail sale"
+    category: "Conditional declarations"
+    citation: "Regulation 10(4)"
+    instrument: labelling_2020
+    citation_status: established
+    mandatory: true
+    affects_overall: true
+    requirement: "A package meant for non-retail sale bears the statement NOT FOR RETAIL SALE. Scored only when you mark the pack as non-retail."
+
+  - id: milk_logo_future
+    title: "Milk logo notified for 2028"
+    category: "Conditional declarations"
+    citation: "Schedule I as proposed to be inserted; not in force"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "The Second Amendment Regulations, 2026, notified on 6 November 2026, insert a milk logo and come into force on 1 July 2028. Absence of that logo is not a failure before then."
+
+  - id: instructions_for_use
+    title: "Instructions for use"
+    category: "Not measured from text"
+    citation: "Regulation 5(13)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Instructions are required where they are needed for proper use or for health and safety, for example refrigerate after opening. If none are printed, the checker cannot know whether any were required."
+
+  - id: fopl_status
+    title: "Front-of-pack nutrition warning"
+    category: "Not measured from text"
+    citation: "No in-force clause number"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "A red-hexagon or star-rating front-of-pack nutrition mark is not a notified requirement of the 2020 regulations as consolidated in compendium Version VIII. It is not scored as missing."
+
+  - id: display_legibility
+    title: "Letter height on the principal display panel"
+    category: "Not measured from text"
+    citation: "Regulation 6(3)"
+    instrument: labelling_2020
+    citation_status: verify
+    mandatory: false
+    affects_overall: false
+    requirement: "Numeral and letter height on the principal display panel follows the table in regulation 6(3). A photograph is not scaled to the pack, so height is not scored."
